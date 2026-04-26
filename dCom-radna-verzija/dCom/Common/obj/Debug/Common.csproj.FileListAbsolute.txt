@@ -3,3 +3,9 @@ C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\bin\Debug\Common.pdb
 C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\obj\Debug\Common.dll
 C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\obj\Debug\Common.pdb
 C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\obj\Debug\Common.csprojResolveAssemblyReference.cache
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\Common\bin\Debug\Common.dll
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\Common\bin\Debug\Common.pdb
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\Common\obj\Debug\Common.dll
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\Common\obj\Debug\Common.pdb

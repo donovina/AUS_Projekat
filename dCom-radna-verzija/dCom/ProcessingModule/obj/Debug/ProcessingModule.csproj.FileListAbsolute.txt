@@ -6,3 +6,12 @@ C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\bin\Debug\Modbus.dl
 C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\bin\Debug\Common.pdb
 C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\obj\Debug\ProcessingModule.dll
 C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\obj\Debug\ProcessingModule.pdb
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\bin\Debug\ProcessingModule.dll
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\bin\Debug\ProcessingModule.pdb
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\bin\Debug\Common.dll
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\bin\Debug\Common.pdb
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\obj\Debug\ProcessingModule.csproj.AssemblyReference.cache
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\obj\Debug\ProcessingModule.csproj.CoreCompileInputs.cache
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\obj\Debug\Processi.B4D6C848.Up2Date
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\obj\Debug\ProcessingModule.dll
+C:\Users\Nikola\Documents\GitHub\AUS_Projekat\AUS_Projekat\dCom-radna-verzija\dCom\ProcessingModule\obj\Debug\ProcessingModule.pdb
